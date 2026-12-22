@@ -1,0 +1,3 @@
+Flying Bald Eagle by Mint, CC0 1.0. https://mint.gg/free-3d-models/flying-bald-eagle
+https://creativecommons.org/publicdomain/zero/1.0/
+Three.js 0.180.0: assets/js/three-LICENSE.txt

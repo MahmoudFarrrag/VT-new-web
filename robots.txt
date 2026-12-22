@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /tools/
+Sitemap: https://mahmoudfarrrag.github.io/VT-new-web/sitemap.xml
